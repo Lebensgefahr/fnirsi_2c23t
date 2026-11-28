@@ -1,3 +1,51 @@
+# F2C23T-EN-V2.3.4.bin
+
+## Changes
+
+- Increased zero calibration duration and improved accuracy by averaging eight acquisition frames.
+- Added the Gain Adjust menu item for independent gain calibration of CH1 and CH2.
+
+### Oscilloscope Gain Correction
+
+1. Set both gain correction coefficients to `1.0000` in **Settings → Gain Adjust**.
+2. Disconnect the probes and long-press **AUTO** to perform zero calibration.
+3. Set the oscilloscope to **DC coupling, X1, 5 ms/div**.
+4. Connect both channels to a stable DC voltage source and measure the actual voltage with an accurate multimeter.
+5. Record the Vavg readings for both channels using the following voltage ranges:
+
+   | Reference voltage | Vertical scale (V/div) |
+   |------------------:|----------------------:|
+   | 2 V               | 500 mV                |
+   | 4 V               | 1 V                   |
+   | 8 V               | 2 V                   |
+   | 20 V              | 5 V                   |
+   | 30 V              | 10 V                  |
+
+6. Calculate the correction coefficient for each measurement:
+
+   `Gain = Multimeter voltage / Oscilloscope Vavg`
+
+7. Verify that the calculated coefficients are approximately consistent across all tested vertical ranges.
+8. Average the coefficients separately for each channel and enter the results in **Settings → Gain Adjust**.
+
+
+### Example
+
+| Channel | Gain correction |
+|---------|----------------:|
+| CH1     | 1.0641          |
+| CH2     | 0.9955          |
+
+#### Notes
+
+- Use a stable DC voltage source with minimal ripple.
+- Exact reference voltages are not required. Use the actual multimeter readings.
+- Average several Vavg readings if they fluctuate.
+- A single gain coefficient per channel applies to all vertical ranges.
+- Gain coefficients are automatically saved in non-volatile memory.
+- Zero calibration does not reset gain coefficients.
+- Restoring default settings resets both coefficients to `1.0000`.
+
 # F2C23T-EN-V2.2.5.bin
 
 ## Changes
