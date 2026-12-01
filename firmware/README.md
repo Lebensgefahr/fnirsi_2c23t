@@ -1,5 +1,8 @@
 # F2C23T-EN-V2.1.3.bin
 
+**HW3 version supported only.** 
+If you have original version which can be updated by 2.0.2 than you can use this one.
+
 ## Firmware improvements
 
 ### Oscilloscope
