@@ -1,4 +1,5 @@
-#**HW3 version supported only.** 
+> [!WARNING]
+> **Only HW3 hardware is supported.**
 If you have original version which can be updated by 2.0.2 than you can use this one.
 
 # F2C23T-EN-V2.1.7.bin
