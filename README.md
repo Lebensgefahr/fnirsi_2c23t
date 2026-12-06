@@ -16,9 +16,13 @@ and you will only be able to access the bootloader again by performing a reset a
 
 # Device is not powering on after firmware update.
 Press and hold the MENU and POWER buttons simultaneously. 
-Briefly press the button inside the small pinhole on the right side of the device. 
+Briefly press the RESET button inside the small pinhole on the right side of the device. 
 Keep holding MENU and POWER for a couple more seconds.
 Bootloader will show it's message on the screen.
+
+Or you can briefly press RESET. After that device is turned off. Then you can press and hold MENU
+and press POWER to enter the bootloader.
+
 
 # Hidden functions
 
