@@ -4,6 +4,8 @@ If you have original version which can be updated by 2.0.2 than you can use this
 
 # F2C23T-EN-V2.2.0.bin
 
+sha256 b85bde6157f2ecccefef3437d2e2460099638cfcaa16900c7262ea6f10732775
+
 ## What's Changed
 
 - Added LCD Quiet (LCDQ) mode to suppress display-induced interference in waveform acquisition.
