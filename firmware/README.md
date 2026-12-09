@@ -131,6 +131,17 @@ If a trigger has already been accepted, regular LCD updates are postponed until 
 After READY, the MCU reads the captured data and immediately rearms the FPGA (except in SINGLE mode), then performs calculations, waveform rendering, and LCD transfer.
 LCDQ OFF allows acquisition and LCD transfer to overlap. LCDQ ON coordinates LCD transfers with the FPGA trigger state to suppress display-induced interference.
 
+### Measurement Cursors
+
+- Press **CURSOR** to cycle between normal controls, trigger level adjustment, and cursor mode.
+- Use **LEFT/RIGHT** to activate and move time cursors (Δt).
+- Use **UP/DOWN** to activate and move voltage cursors (ΔV).
+- Briefly press **RUN** to switch between cursors A and B.
+- Press **CURSOR** or **MOVE** to exit cursor control. Once adjusted, the cursors remain visible while using other oscilloscope functions.
+- Re-enter cursor mode to adjust the existing cursors.
+- Hold **RUN** while in cursor mode to hide the cursors completely.
+
+Cursor positions are preserved when switching between time and voltage measurements. Opening a menu temporarily hides the cursors.
 
 # F2C23T-EN-V2.1.7.bin
 
