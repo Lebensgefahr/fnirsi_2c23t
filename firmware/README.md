@@ -2,6 +2,20 @@
 > **Only HW3 hardware is supported.**
 If you have original version which can be updated by 2.0.2 than you can use this one.
 
+# F2C23T-EN-V2.2.1.bin
+
+sha256 56e64518ef7c463da3a8ae9ba2d4501a196cf37da878e610a0b51387c12790c3
+
+### Improvements
+- Synchronized LCD transfers in ROLL mode when LCDQ is enabled.
+- Reduced cursor movement step to one pixel.
+
+### Bug Fixes
+- Fixed PRM panel refresh in NORMAL mode while waiting for a trigger.
+- Fixed waveform history scaling in ROLL mode when changing vertical sensitivity.
+- Fixed PRM calculations for ROLL history containing samples from different vertical ranges.
+
+
 # F2C23T-EN-V2.2.0.bin
 
 sha256 b85bde6157f2ecccefef3437d2e2460099638cfcaa16900c7262ea6f10732775
