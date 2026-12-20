@@ -2,6 +2,22 @@
 > **Only HW3 hardware is supported.**
 If you have original version which can be updated by 2.0.2 than you can use this one.
 
+# F2C23T-EN-V2.2.3.bin
+
+sha256 57c9f855d72c2435d948902b800fae3ff1b31ecd4b47e8df8c3fc3abd5519189
+
+## Changes
+
+- Optimized text rendering and pixel drawing.
+- Accelerated waveform area clearing.
+- Optimized ADC sample processing and waveform calculations.
+- Improved minimum and maximum value calculations.
+- Implemented a 16-bit integer lookup table (LUT).
+- Improved trigger level adjustment precision.
+- Reduced main loop execution time by approximately 15%.
+- Increased waveform refresh rate from 85 to 100 FPS.
+
+
 # F2C23T-EN-V2.2.1.bin
 
 sha256 56e64518ef7c463da3a8ae9ba2d4501a196cf37da878e610a0b51387c12790c3
